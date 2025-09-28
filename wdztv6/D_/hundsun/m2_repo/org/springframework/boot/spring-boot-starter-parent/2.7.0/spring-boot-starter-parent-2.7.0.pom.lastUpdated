@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Feb 20 08:57:48 CST 2025
+http\://0.0.0.0/.error=Could not transfer artifact org.springframework.boot\:spring-boot-starter-parent\:pom\:2.7.0 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [releases (http\://artifactory.hundsun.com/artifactory/hcreator1.0-mvn-virtual, default, releases+snapshots), hundsun_rd_hosted_snapshot (http\://artifactory.hundsun.com/artifactory/hcreator1.0-mvn-virtual, default, releases+snapshots)]
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1740013057768
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1740013068637
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact org.springframework.boot\:spring-boot-starter-parent\:pom\:2.7.0 from/to central (https\://repo.maven.apache.org/maven2)\: Read timed out
